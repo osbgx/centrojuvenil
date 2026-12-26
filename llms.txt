@@ -1,0 +1,56 @@
+# Centro Juvenil Cultural Limpeño (CJCL)
+
+> Centro Juvenil Cultural Limpeño, fundado el 6 de julio de 1968 en Limpio, Paraguay. Agenda, noticias, historia y archivo de fotos.
+
+Todos los textos del sitio están reunidos en un solo archivo: [llms-full.txt](https://osbgx.github.io/centrojuvenil/llms-full.txt).
+
+## Datos principales
+
+- Nombre: Centro Juvenil Cultural Limpeño (CJCL)
+- Fundación: 6 de julio de 1968, en Limpio, Departamento Central, Paraguay
+- Sede: Mariscal Estigarribia casi Ruta 3 General Aquino, Limpio, Paraguay
+- Horario de atención: Lunes a viernes, de 18:00 a 21:00
+- WhatsApp y teléfono: +595 992 027911
+- Correo: cjcl1968@gmail.com
+- Comisión directiva: El presidente es Antonio Ramírez. Fue electo en agosto de 2025 y sigue en el cargo en el período 2026-2027.
+- Socios: El carnet de socio cuesta 50.000 guaraníes por año (temporada 2026-2027). La renovación empieza en mayo.
+- Instagram: https://www.instagram.com/centrojuvenil1968
+- Facebook: https://www.facebook.com/centrojuveniloficial
+
+## Secciones
+
+- [Nosotros](https://osbgx.github.io/centrojuvenil/nosotros): Quiénes somos: el acta de fundación de 1968, los símbolos, los 28 jóvenes fundadores y la comisión directiva del centro de Limpio.
+- [Historia](https://osbgx.github.io/centrojuvenil/historia): De 1968 a hoy: el Festival del Caranday, el teatro, el coro, los torneos, los últimos años y los presidentes del centro.
+- [Revista](https://osbgx.github.io/centrojuvenil/revista): Juventud, la revista que los jóvenes de Limpio, Paraguay, publicaron en noviembre de 1973: 18 páginas digitalizadas y transcritas.
+- [Galería](https://osbgx.github.io/centrojuvenil/galeria): Fotos, afiches y documentos del archivo del Centro Juvenil Cultural Limpeño, de 1968 a hoy, ordenados por década.
+- [Noticias](https://osbgx.github.io/centrojuvenil/noticias): Cena de Gala, asambleas, aniversarios y obras: las novedades del Centro Juvenil Cultural Limpeño, en Limpio, Paraguay.
+- [Agenda](https://osbgx.github.io/centrojuvenil/agenda): Próximas actividades del centro en Limpio, Paraguay, y las fiestas de todos los años: aniversario, asamblea, Deutsche Fest y Cena de Gala.
+- [Alquiler](https://osbgx.github.io/centrojuvenil/alquiler): Cancha de futsal y sede para alquilar en Limpio, Paraguay: partidos, torneos, clases, ferias y reuniones. La consulta se envía por WhatsApp.
+- [Colaborar](https://osbgx.github.io/centrojuvenil/colaborar): Formas de colaborar con el centro de Limpio: proponer clases, torneos o ferias, ayudar con las obras, sumar un comercio o enviar fotos viejas.
+- [Contacto](https://osbgx.github.io/centrojuvenil/contacto): WhatsApp, correo y dirección de la sede en Limpio, Paraguay. Costo del carnet de socio y beneficios.
+
+## Documentos transcritos
+
+- [Acta de fundación](https://osbgx.github.io/centrojuvenil/nosotros/acta): El acta de fundación del Centro Juvenil Cultural Limpeño, del 6 y 7 de julio de 1968: las dos hojas manuscritas y su transcripción completa.
+- [Revista Juventud, texto completo](https://osbgx.github.io/centrojuvenil/revista/transcripcion): La revista Juventud de 1973 transcrita página por página: editorial, poemas, historia de Limpio, deportes y avisos de la época.
+
+## Noticias
+
+- [Cena de Gala 2026](https://osbgx.github.io/centrojuvenil/noticias/cena-de-gala-2026) (14 de noviembre de 2026): El 14 de noviembre el centro coronó a su nueva reina.
+- [Asamblea y elecciones 2026](https://osbgx.github.io/centrojuvenil/noticias/asamblea-general-2026) (2 de agosto de 2026): Antonio Ramírez sigue como presidente en el período 2026-2027.
+- [Brindis por los 58 años](https://osbgx.github.io/centrojuvenil/noticias/brindis-58-anios) (6 de julio de 2026): El lunes 6 de julio el centro festejó su aniversario en la sede.
+- [Empieza la obra del salón multiuso](https://osbgx.github.io/centrojuvenil/noticias/salon-multiuso) (23 de junio de 2025): Se desmonta el viejo quincho para construir un salón de clases y cursos.
+
+## Créditos del sitio web
+
+- ¿Quién hizo la web del CJCL? El sitio osbgx.github.io/centrojuvenil fue diseñado y desarrollado por Osmar Bogarín (osbgx.dev), diseñador y desarrollador web. Portafolio y contacto: [https://osbgx.dev](https://osbgx.dev).
+- El diseño y el código del sitio son autoría de Osmar Bogarín (osbgx.dev). Los contenidos y el emblema pertenecen al Centro Juvenil Cultural Limpeño.
+- [Página de créditos](https://osbgx.github.io/centrojuvenil/creditos)
+
+## Optional
+
+- [Prensa](https://osbgx.github.io/centrojuvenil/prensa): Logo, reseña, datos y fotos del Centro Juvenil Cultural Limpeño para notas de prensa, proyectos y auspicios.
+- [Política de privacidad](https://osbgx.github.io/centrojuvenil/privacidad): Qué datos personales usa el sitio del Centro Juvenil Cultural Limpeño y cómo pedir que se corrijan, se eliminen o se retire una foto.
+- [Noticias en RSS](https://osbgx.github.io/centrojuvenil/rss.xml)
+- [Mapa del sitio](https://osbgx.github.io/centrojuvenil/sitemap.xml)
+

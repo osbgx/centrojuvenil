@@ -1,0 +1,2 @@
+var e=(e,t=``)=>`https://wa.me/${e.replace(/\D/g,``)}${t?`?text=${encodeURIComponent(t)}`:``}`,t=(e,t)=>[e,``,...t.filter(([,e])=>e.trim()).map(([e,t])=>`${e}: ${t.trim()}`)].join(`
+`);export{t as n,e as t};

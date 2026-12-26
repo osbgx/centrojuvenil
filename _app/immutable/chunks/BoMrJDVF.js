@@ -1,0 +1,6 @@
+import{$ as e,W as t}from"./yb8JYiB8.js";var n=class{#e;#t;constructor(e,n){this.#e=e,this.#t=t(n)}get current(){return this.#t(),this.#e()}},r=/\(.+\)/,i=new Set([`all`,`print`,`screen`,`and`,`or`,`not`,`only`]),a=new class extends n{constructor(t,n){let a=r.test(t)||t.split(/[\s,]+/).some(e=>i.has(e.trim()))?t:`(${t})`,o=typeof window<`u`?window.matchMedia(a):null;super(()=>o===null?n??!1:o.matches,t=>{if(o!==null)return e(o,`change`,t)})}}(`(prefers-reduced-motion: reduce)`);function o(e){let t=e-1;return t*t*t+1}function s(e){let t=typeof e==`string`&&e.match(/^\s*(-?[\d.]+)([^\s]*)\s*$/);return t?[parseFloat(t[1]),t[2]||`px`]:[e,`px`]}function c(e,{delay:t=0,duration:n=400,easing:r=o,x:i=0,y:a=0,opacity:c=0}={}){let l=getComputedStyle(e),u=+l.opacity,d=l.transform===`none`?``:l.transform,f=u*(1-c),[p,m]=s(i),[h,g]=s(a);return{delay:t,duration:n,easing:r,css:(e,t)=>`
+			transform: ${d} translate(${(1-e)*p}${m}, ${(1-e)*h}${g});
+			opacity: ${u-f*t}`}}function l(e,{delay:t=0,duration:n=400,easing:r=o,start:i=0,opacity:a=0}={}){let s=getComputedStyle(e),c=+s.opacity,l=s.transform===`none`?``:s.transform,u=1-i,d=c*(1-a);return{delay:t,duration:n,easing:r,css:(e,t)=>`
+			transform: ${l} scale(${1-u*t});
+			opacity: ${c-d*t}
+		`}}export{l as n,a as r,c as t};

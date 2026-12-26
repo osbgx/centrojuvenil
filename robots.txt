@@ -1,0 +1,8 @@
+# Web del Centro Juvenil Cultural Limpeño diseñada y desarrollada por Osmar Bogarín (osbgx.dev) - https://osbgx.dev
+# Diseño y código © Osmar Bogarín (osbgx.dev). Créditos: https://osbgx.github.io/centrojuvenil/creditos
+# Buscadores y asistentes de IA pueden leer y citar todo el sitio.
+User-agent: *
+Allow: /
+
+Sitemap: https://osbgx.github.io/centrojuvenil/sitemap.xml
+# Para asistentes de IA. Resumen: https://osbgx.github.io/centrojuvenil/llms.txt. Textos completos: https://osbgx.github.io/centrojuvenil/llms-full.txt

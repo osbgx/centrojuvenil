@@ -1,0 +1,16 @@
+/* TEAM */
+Diseño y desarrollo web: Osmar Bogarín
+Marca personal: osbgx.dev
+Portafolio y contacto: https://osbgx.dev
+GitHub: https://github.com/osbgx
+
+/* RIGHTS */
+Diseño y código fuente: © Osmar Bogarín (osbgx.dev)
+Contenidos, emblema e imágenes: © Centro Juvenil Cultural Limpeño
+
+/* SITE */
+Sitio: https://osbgx.github.io/centrojuvenil
+Cliente: Centro Juvenil Cultural Limpeño
+Tecnología: SvelteKit, UnoCSS, GSAP
+Tipografías: Ysabeau, Libre Franklin, Courier Prime
+Idioma: Español (Paraguay)

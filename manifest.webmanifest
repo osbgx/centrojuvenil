@@ -1,0 +1,20 @@
+{
+	"name": "Centro Juvenil Cultural Limpeño",
+	"short_name": "CJCL",
+	"lang": "es-PY",
+	"start_url": "./",
+	"scope": "./",
+	"display": "minimal-ui",
+	"description": "Centro Juvenil Cultural Limpeño, fundado en 1968 en Limpio, Paraguay.",
+	"background_color": "#d9cadd",
+	"theme_color": "#d9cadd",
+	"icons": [
+		{ "src": "icono-192.png", "sizes": "192x192", "type": "image/png" },
+		{ "src": "icono-512.png", "sizes": "512x512", "type": "image/png" }
+	],
+	"shortcuts": [
+		{ "name": "Agenda", "url": "agenda" },
+		{ "name": "Alquiler", "url": "alquiler" },
+		{ "name": "Contacto", "url": "contacto" }
+	]
+}
