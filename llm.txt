@@ -50,6 +50,7 @@ Todos los textos del sitio están reunidos en un solo archivo: [llms-full.txt](h
 ## Optional
 
 - [Prensa](https://osbgx.github.io/centrojuvenil/prensa): Logo, reseña, datos y fotos del Centro Juvenil Cultural Limpeño para notas de prensa, proyectos y auspicios.
+- [Términos](https://osbgx.github.io/centrojuvenil/terminos): Términos del Centro Juvenil Cultural Limpeño: fotos y videos en los eventos, participación de menores, alquiler y uso del sitio.
 - [Política de privacidad](https://osbgx.github.io/centrojuvenil/privacidad): Qué datos personales usa el sitio del Centro Juvenil Cultural Limpeño y cómo pedir que se corrijan, se eliminen o se retire una foto.
 - [Noticias en RSS](https://osbgx.github.io/centrojuvenil/rss.xml)
 - [Mapa del sitio](https://osbgx.github.io/centrojuvenil/sitemap.xml)
