@@ -1,1 +1,0 @@
-import{G as e,M as t,kt as n,q as r}from"./yb8JYiB8.js";var i=r(`<div class="transcrito svelte-1g96gg9"></div>`);function a(r,a){var o=i();t(o,()=>a.html,!0),n(o),e(r,o)}export{a as t};

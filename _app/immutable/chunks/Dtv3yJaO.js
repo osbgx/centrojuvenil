@@ -1,0 +1,1 @@
+import{F as e,G as t,M as n,T as r,gt as i,kt as a,q as o}from"./yb8JYiB8.js";var s=o(`<div></div>`);function c(o,c){var l=s();n(l,()=>c.html,!0),a(l),i(()=>r(l,1,e([`transcrito`,c.letra]),`svelte-1g96gg9`)),t(o,l)}export{c as t};

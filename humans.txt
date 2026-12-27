@@ -12,5 +12,5 @@ Contenidos, emblema e imágenes: © Centro Juvenil Cultural Limpeño
 Sitio: https://osbgx.github.io/centrojuvenil
 Cliente: Centro Juvenil Cultural Limpeño
 Tecnología: SvelteKit, UnoCSS, GSAP
-Tipografías: Ysabeau, Libre Franklin, Courier Prime
+Tipografías: Ysabeau, Libre Franklin, Courier Prime, La Belle Aurore
 Idioma: Español (Paraguay)
