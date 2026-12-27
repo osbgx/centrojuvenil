@@ -36,7 +36,7 @@ Todos los textos del sitio están reunidos en un solo archivo: [llms-full.txt](h
 
 ## Noticias
 
-- [Cena de Gala 2026](https://osbgx.github.io/centrojuvenil/noticias/cena-de-gala-2026) (14 de noviembre de 2026): El 14 de noviembre el centro coronó a su nueva reina.
+- [Cena de Gala 2026](https://osbgx.github.io/centrojuvenil/noticias/cena-de-gala-2026) (14 de noviembre de 2026): El 14 de noviembre el centro coronó a su nueva reina, Esther Magali Mendoza Gómez.
 - [Asamblea y elecciones 2026](https://osbgx.github.io/centrojuvenil/noticias/asamblea-general-2026) (2 de agosto de 2026): Antonio Ramírez sigue como presidente en el período 2026-2027.
 - [Brindis por los 58 años](https://osbgx.github.io/centrojuvenil/noticias/brindis-58-anios) (6 de julio de 2026): El lunes 6 de julio el centro festejó su aniversario en la sede.
 - [Empieza la obra del salón multiuso](https://osbgx.github.io/centrojuvenil/noticias/salon-multiuso) (23 de junio de 2025): Se desmonta el viejo quincho para construir un salón de clases y cursos.
